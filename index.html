@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taysir Marouf — data analysis</title>
+<meta name="description" content="Five data analysis projects in Python and SQL: gold prices, retail sales, a cleaning pipeline, customer churn and an A/B test.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="wrap">
+  <div class="head">
+    <h1>Taysir Marouf</h1>
+    <p class="role">Data analysis in Python and SQL</p>
+    <p class="links">
+      <a href="mailto:tetmar414@gmail.com">tetmar414@gmail.com</a>
+      <span class="sep">·</span>
+      <a href="https://github.com/Tayser7">github.com/Tayser7</a>
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="about">
+    <p>I take a file, work out what it can actually support, and write the answer so
+    someone can act on it. The five projects below do that end to end: the code that
+    reads the data, the tests that hold the numbers in place, and a report built from
+    the same summary file as every figure on the page.</p>
+  </section>
+
+  <section class="projects">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <div class="text">
+        <p class="eyebrow">Time series · <a href="https://github.com/Tayser7/gold-price-analysis">gold-price-analysis</a></p>
+        <h3>Gold: long-run returns, drawdowns, and a range for 2027–2030</h3>
+        <p>2,327 monthly prices in US dollars back to 1833, deflated with the CPI, behind an
+        analysis of long-run returns, drawdowns and seasonality. The last section turns those
+        measurements into a range and stops there: no model, no forecast.</p>
+        <p class="finding"><strong>Finding:</strong> the worst nominal drawdown was 62% and
+        it took nineteen years to recover, from January 1980 to July 1999.</p>
+      </div>
+      <figure><img src="assets/gold.png" alt="Gold price on a log scale, 1971 to 2026"></figure>
+    </article>
+
+    <article class="project">
+      <div class="text">
+        <p class="eyebrow">SQL and reporting · <a href="https://github.com/Tayser7/retail-sales-analysis">retail-sales-analysis</a></p>
+        <h3>Olist retail sales</h3>
+        <p>99,441 orders from a Brazilian marketplace over October 2016 to August 2018,
+        loaded into SQLite as eight linked tables. Six business questions answered in SQL,
+        then a report and a dashboard built on those answers.</p>
+        <p class="finding"><strong>Finding:</strong> delivery speed moves the review score.
+        Orders that arrive in three days or less average 4.48; orders that take 22 days or
+        more average 3.11.</p>
+      </div>
+      <figure><img src="assets/retail.png" alt="Monthly revenue for the marketplace"></figure>
+    </article>
+
+    <article class="project">
+      <div class="text">
+        <p class="eyebrow">Data quality · <a href="https://github.com/Tayser7/data-cleaning-analysis">data-cleaning-analysis</a></p>
+        <h3>NYC 311: cleaning the record before reading it</h3>
+        <p>334,888 service requests from June 2026, cleaned with rules that are written
+        down and tested. The file has requests that close before they open, sixty spellings
+        for a handful of places, and rows that claim a closed status with no close date.</p>
+        <p class="finding"><strong>Finding:</strong> the headline median hides two services.
+        Parking and noise complaints close in about an hour and a half; housing, sanitation
+        and health take days or weeks.</p>
+      </div>
+      <figure><img src="assets/cleaning.png" alt="Median hours to close by complaint type"></figure>
+    </article>
+
+    <article class="project">
+      <div class="text">
+        <p class="eyebrow">Prediction · <a href="https://github.com/Tayser7/customer-churn-analysis">customer-churn-analysis</a></p>
+        <h3>Telecom customer churn</h3>
+        <p>7,043 customers, a logistic model that ranks them by risk, and the money a
+        retention campaign on that list is worth. Every figure comes from one summary file,
+        and the report is generated from it.</p>
+        <p class="finding"><strong>Finding:</strong> month-to-month contracts churn at 42.7%
+        against 2.8% on two-year terms, and the riskiest fifth of customers holds half of
+        all churners (AUC 0.845).</p>
+      </div>
+      <figure><img src="assets/churn.png" alt="Churn rate by contract type"></figure>
+    </article>
+
+    <article class="project">
+      <div class="text">
+        <p class="eyebrow">Experiment · <a href="https://github.com/Tayser7/ab-test-analysis">ab-test-analysis</a></p>
+        <h3>A/B test: moving the gate</h3>
+        <p>90,189 players randomised between two positions for the level gate in a mobile
+        game. The readout covers the difference, its interval, the smallest effect the
+        sample could catch, and what the change is worth in money.</p>
+        <p class="finding"><strong>Finding:</strong> the change cut seven-day retention by
+        0.82 points (p = 0.0016), so the call was not to ship it.</p>
+      </div>
+      <figure><img src="assets/ab.png" alt="Difference in retention between the two arms"></figure>
+    </article>
+  </section>
+
+  <section class="skills">
+    <h2>What the repos show</h2>
+    <dl>
+      <dt>Analysis</dt>
+      <dd>Python with pandas, NumPy and scikit-learn; SQL on SQLite across linked tables;
+      logistic regression; hypothesis tests, confidence intervals and power.</dd>
+      <dt>Data handling</dt>
+      <dd>Cleaning rules that are written down and tested, joins and aggregation, reproducible
+      pipelines where a rerun reproduces every number.</dd>
+      <dt>Reporting</dt>
+      <dd>matplotlib charts, HTML and PDF reports generated from a single summary file,
+      READMEs that state the data source, the method and the limits.</dd>
+      <dt>Engineering</dt>
+      <dd>pytest suites over the calculations, small commits with real messages, git and GitHub.</dd>
+    </dl>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:tetmar414@gmail.com">tetmar414@gmail.com</a>, or find the code at
+    <a href="https://github.com/Tayser7">github.com/Tayser7</a>.</p>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>Every figure on this page comes from the project it describes.</p>
+</footer>
+</body>
+</html>
