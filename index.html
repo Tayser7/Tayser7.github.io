@@ -6,6 +6,12 @@
 <title>Taysir Marouf — data analysis</title>
 <meta name="description" content="Five data analysis projects in Python and SQL: gold prices, retail sales, a cleaning pipeline, customer churn and an A/B test.">
 <link rel="stylesheet" href="styles.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Taysir Marouf - data analysis in Python and SQL">
+<meta property="og:description" content="Five data analysis projects in Python and SQL: gold prices since 1833, 99,441 retail orders, a cleaning study, customer churn and an A/B test. Code, tests and a report for each.">
+<meta property="og:url" content="https://tayser7.github.io/">
+<meta property="og:image" content="https://tayser7.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <header class="wrap">
@@ -16,6 +22,8 @@
       <a href="mailto:tetmar414@gmail.com">tetmar414@gmail.com</a>
       <span class="sep">·</span>
       <a href="https://github.com/Tayser7">github.com/Tayser7</a>
+      <span class="sep">&middot;</span>
+      <a href="https://www.linkedin.com/in/taysir-marouf-a8b793311">linkedin.com/in/taysir-marouf</a>
     </p>
   </div>
 </header>
@@ -34,20 +42,21 @@
 
     <article class="project">
       <div class="text">
-        <p class="eyebrow">Time series · <a href="https://github.com/Tayser7/gold-price-analysis">gold-price-analysis</a></p>
+        <p class="eyebrow">Time series · <a href="https://github.com/Tayser7/gold-price-analysis">gold-price-analysis</a> <span class="sep">&middot;</span> <a href="https://github.com/Tayser7/gold-price-analysis/blob/main/report/gold_report_en.pdf">PDF</a></p>
         <h3>Gold: long-run returns, drawdowns, and a range for 2027–2030</h3>
         <p>2,327 monthly prices in US dollars back to 1833, deflated with the CPI, behind an
         analysis of long-run returns, drawdowns and seasonality. The last section turns those
         measurements into a range and stops there: no model, no forecast.</p>
-        <p class="finding"><strong>Finding:</strong> the worst nominal drawdown was 62% and
-        it took nineteen years to recover, from January 1980 to July 1999.</p>
+        <p class="finding"><strong>Finding:</strong> the worst nominal drawdown was 62%, from
+        $675 in January 1980 to $256 in July 1999, and the price did not get back above its 1980
+        peak until May 2006, 26 years later (45 years in real terms).</p>
       </div>
       <figure><img src="assets/gold.png" alt="Gold price on a log scale, 1971 to 2026"></figure>
     </article>
 
     <article class="project">
       <div class="text">
-        <p class="eyebrow">SQL and reporting · <a href="https://github.com/Tayser7/retail-sales-analysis">retail-sales-analysis</a></p>
+        <p class="eyebrow">SQL and reporting · <a href="https://github.com/Tayser7/retail-sales-analysis">retail-sales-analysis</a> <span class="sep">&middot;</span> <a href="https://github.com/Tayser7/retail-sales-analysis/blob/main/report/retail_report.pdf">PDF</a></p>
         <h3>Olist retail sales</h3>
         <p>99,441 orders from a Brazilian marketplace over October 2016 to August 2018,
         loaded into SQLite as eight linked tables. Six business questions answered in SQL,
@@ -61,7 +70,7 @@
 
     <article class="project">
       <div class="text">
-        <p class="eyebrow">Data quality · <a href="https://github.com/Tayser7/data-cleaning-analysis">data-cleaning-analysis</a></p>
+        <p class="eyebrow">Data quality · <a href="https://github.com/Tayser7/data-cleaning-analysis">data-cleaning-analysis</a> <span class="sep">&middot;</span> <a href="https://github.com/Tayser7/data-cleaning-analysis/blob/main/report/cleaning_report.pdf">PDF</a></p>
         <h3>NYC 311: cleaning the record before reading it</h3>
         <p>334,888 service requests from June 2026, cleaned with rules that are written
         down and tested. The file has requests that close before they open, sixty spellings
@@ -75,7 +84,7 @@
 
     <article class="project">
       <div class="text">
-        <p class="eyebrow">Prediction · <a href="https://github.com/Tayser7/customer-churn-analysis">customer-churn-analysis</a></p>
+        <p class="eyebrow">Prediction · <a href="https://github.com/Tayser7/customer-churn-analysis">customer-churn-analysis</a> <span class="sep">&middot;</span> <a href="https://github.com/Tayser7/customer-churn-analysis/blob/main/report/churn_report.pdf">PDF</a></p>
         <h3>Telecom customer churn</h3>
         <p>7,043 customers, a logistic model that ranks them by risk, and the money a
         retention campaign on that list is worth. Every figure comes from one summary file,
@@ -89,7 +98,7 @@
 
     <article class="project">
       <div class="text">
-        <p class="eyebrow">Experiment · <a href="https://github.com/Tayser7/ab-test-analysis">ab-test-analysis</a></p>
+        <p class="eyebrow">Experiment · <a href="https://github.com/Tayser7/ab-test-analysis">ab-test-analysis</a> <span class="sep">&middot;</span> <a href="https://github.com/Tayser7/ab-test-analysis/blob/main/report/ab_report.pdf">PDF</a></p>
         <h3>A/B test: moving the gate</h3>
         <p>90,189 players randomised between two positions for the level gate in a mobile
         game. The readout covers the difference, its interval, the smallest effect the
@@ -120,8 +129,9 @@
 
   <section class="contact">
     <h2>Contact</h2>
-    <p>Email <a href="mailto:tetmar414@gmail.com">tetmar414@gmail.com</a>, or find the code at
-    <a href="https://github.com/Tayser7">github.com/Tayser7</a>.</p>
+    <p>Email <a href="mailto:tetmar414@gmail.com">tetmar414@gmail.com</a>, find the code at
+    <a href="https://github.com/Tayser7">github.com/Tayser7</a>, or connect on
+    <a href="https://www.linkedin.com/in/taysir-marouf-a8b793311">LinkedIn</a>.</p>
   </section>
 
 </main>
@@ -131,3 +141,4 @@
 </footer>
 </body>
 </html>
+
